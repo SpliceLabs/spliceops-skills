@@ -1,0 +1,9 @@
+{
+  "name": "spliceops-skills",
+  "version": "0.1.0",
+  "description": "Agent skills published by SpliceOps. evaluate-spliceops helps an agent judge whether SpliceOps fits a company.",
+  "author": { "name": "SpliceOps", "url": "https://www.spliceops.ai" },
+  "homepage": "https://www.spliceops.ai",
+  "repository": "https://github.com/SpliceLabs/spliceops-skills",
+  "keywords": ["spliceops", "agent-skills", "ai-adoption", "evaluation"]
+}

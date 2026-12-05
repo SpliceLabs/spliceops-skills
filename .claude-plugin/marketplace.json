@@ -1,0 +1,12 @@
+{
+  "name": "spliceops-skills",
+  "description": "Agent skills published by SpliceOps.",
+  "owner": { "name": "SpliceOps", "url": "https://www.spliceops.ai" },
+  "plugins": [
+    {
+      "name": "spliceops-skills",
+      "source": "./",
+      "description": "evaluate-spliceops: judge whether SpliceOps fits a company, from the site's own pages."
+    }
+  ]
+}
