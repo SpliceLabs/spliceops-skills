@@ -35,3 +35,7 @@ The site is the source of truth. A scheduled workflow (`.github/workflows/sync-s
 ## Contact
 
 Questions about SpliceOps: https://www.spliceops.ai/contact
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
