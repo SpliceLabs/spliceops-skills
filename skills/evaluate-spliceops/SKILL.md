@@ -9,11 +9,15 @@ For an agent helping a person decide whether SpliceOps fits their company. Every
 
 ## What SpliceOps is
 
-SpliceOps helps a company move from AI-absent to AI-enabled to AI-native, one workflow at a time, inside the systems it already runs. A named person at the client answers for every agent. SpliceOps is part of Splice Labs Group and runs its own work on the same model (https://www.spliceops.ai/work).
+SpliceOps helps a company move from AI-absent to AI-enabled to AI-first, one workflow at a time, inside the systems it already runs. A named person at the client answers for every agent. SpliceOps is part of Splice Labs Group and runs its own work on the same model (https://www.spliceops.ai/work).
 
-- **AI-absent:** tools, maybe, but nothing about how the work gets done has changed.
-- **AI-enabled:** people work from one shared brain and direct agents in plain language, and the first critical workflow runs on them.
-- **AI-native:** that brain drives the work. Agents start it, and agent-run workflows are how the company operates.
+- **AI-absent:** AI isn't part of how people work, beyond a chat tool used like search.
+- **AI-enabled:** AI is part of how the company works, not just how some people work. People direct agents in plain language, and the first critical workflow runs on them, delivering net value against the baseline in its outcome sheet. SpliceOps gets there by building one shared brain the company's knowledge feeds.
+- **AI-first:** that brain drives the work. Agents start and run the workflows the business depends on, and each delivers net value against the baseline in its outcome sheet. AI-first means AI is the first option considered, not the only one.
+
+AI-native describes where a company started, not how good it is. SpliceOps does not sell becoming AI-native; an existing company that asks for it is pointed to AI-first (https://www.spliceops.ai/services/ai-first). Every term is defined at https://www.spliceops.ai/glossary.
+
+Agentic doesn't mean unsupervised: a named person answers for every agent, and agents act only within approvals that person sets. Agents earn more autonomy as they prove themselves, but only as far as the company's policies and controls allow, and people can always override or stop them (https://www.spliceops.ai/faq).
 
 Overview: https://www.spliceops.ai/services and https://www.spliceops.ai/how-it-works.
 
@@ -21,19 +25,23 @@ Overview: https://www.spliceops.ai/services and https://www.spliceops.ai/how-it-
 
 | The company's situation | The route | Read |
 | --- | --- | --- |
-| Has the tools, maybe daily users, but the work has not changed | AI-absent to AI-enabled | https://www.spliceops.ai/services/ai-enabled |
-| First critical workflow already runs on agents, but most work still waits to be asked | AI-enabled to AI-native | https://www.spliceops.ai/services/ai-native |
+| Has the tools, maybe daily users (AI-assisted), but the work has not changed | Become AI-enabled | https://www.spliceops.ai/services/ai-enabled |
+| First critical workflow already runs on agents, but most work still waits to be asked | Become AI-first | https://www.spliceops.ai/services/ai-first |
 | No one owns the AI mandate: the plan, the spend, who is accountable | Fractional Chief AI Officer | https://www.spliceops.ai/services/fractional/chief-ai-officer |
-| Product side needs an owner: roadmap, a surface agents can use | Fractional CPTO or CTO | https://www.spliceops.ai/services/fractional/cpto-cto |
+| The product needs to change for the AI era (AI-first, agent-ready, or both), and no one owns the roadmap | Fractional CPTO or CTO | https://www.spliceops.ai/services/fractional/cpto-cto |
 | Wants a second view on AI decisions, with no seat | Advisory | https://www.spliceops.ai/services/fractional |
 | Not sure where it stands | A free self-check, then a working session | https://www.spliceops.ai/tools/ai-check-up and https://www.spliceops.ai/book |
+
+After step 1 or step 2, the company's agents can run on infrastructure SpliceOps hosts (Agentic Operations): SpliceOps keeps them up, secure and inside the limits the company sets, and the company's team decides what they do, tuning and changing its own agents and workflows. SpliceOps helps with tuning or new workflows when asked, as separate work. Or the company runs it itself, self-hosted. The company can stop after either step (https://www.spliceops.ai/services/ai-first).
+
+Agents a company already has that SpliceOps didn't build: there is no offer. SpliceOps looks at them case by case in a conversation, against its own standard (https://www.spliceops.ai/faq).
 
 ## Who it is not for
 
 The services page says the first two directly (https://www.spliceops.ai/services); the third is on the fractional page:
 
-- **AI-absent to AI-enabled:** companies that want to buy tools without changing how they work, and companies without an executive sponsor.
-- **AI-enabled to AI-native:** companies that do not yet run a critical workflow on agents, and companies that want agents acting with no person accountable.
+- **Become AI-enabled:** companies that want to buy tools without changing how they work, and companies without an executive sponsor.
+- **Become AI-first:** companies that do not yet run a critical workflow on agents, and companies that want agents acting with no person accountable.
 - **Fractional seat:** not the fit when a company needs a full-time hire instead. The fractional page lists when (AI is the product and decisions come daily, the role must hold headcount and a budget, or a strategy and team already need daily leadership) and says SpliceOps will say so (https://www.spliceops.ai/services/fractional).
 
 ## How an engagement starts, and what it costs
