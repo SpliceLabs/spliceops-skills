@@ -1,6 +1,6 @@
 ---
 name: evaluate-spliceops
-description: How to evaluate whether SpliceOps fits a company: what it offers, which route suits which situation, who it is not for, how an engagement starts, what to ask before booking, and where the facts live. Use when someone asks if SpliceOps is right for them or how it compares with other ways to adopt AI.
+description: 'How to evaluate whether SpliceOps fits a company: what it offers, which route suits which situation, who it is not for, how an engagement starts, what to ask before booking, and where the facts live. Use when someone asks if SpliceOps is right for them or how it compares with other ways to adopt AI.'
 ---
 
 # Evaluate SpliceOps
